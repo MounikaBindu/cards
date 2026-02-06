@@ -9,8 +9,10 @@
     padding-bottom: 25px;
     padding-top: 25px;
     border-radius: 5px;
+    flex-shrink: 0;
 
 }
+
 .img2,.img1,.img3{
     width: 60px;
     height: 60px;
@@ -27,4 +29,5 @@
     justify-content: center;
     position: relative;
     top:150px;
+    flex-wrap: wrap;
 }
